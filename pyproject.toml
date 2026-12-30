@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "idlefree-seed"
-version = "0.0.1"
+version = "0.1.0"
 description = "Runtime secret references and seed sources for IdleFree agents: resolve ssm:/<parameter> and vault:<url>,<credential>,<path>, and detect the fetched credential's type. Standard library only."
 readme = "README.md"
 requires-python = ">=3.9"
